@@ -119,7 +119,7 @@ See [`process-mining.html`](process-mining.html), [`documents.html`](documents.h
 
 ## Citations
 
-The associated PeerJ Computer Science manuscript is:
+The associated manuscript is:
 
 > *A Reproducible AI Agent Architecture for Transparent Admissions: From Notebook Based Tools to a Process Mined Digital Twin.*
 
